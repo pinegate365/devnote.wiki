@@ -10,12 +10,11 @@
 
 # git子模块submodule的使用
 
-## clone 一个带submodule的项目
-
+- clone 一个带submodule的项目  
 `git clone <project> --recurse-submodules`  
 or in two steps:  
 `git clone <project>`  
 `cd <project dir> && git submodule update --init --recursive`
 
-## 添加已有仓库成为submodule
+- 添加已有仓库成为submodule  
 `git submodule add https://github.com/foo/foo.git`
