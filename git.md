@@ -18,3 +18,6 @@ or in two steps:
 
 - 添加已有仓库成为submodule  
 `git submodule add https://github.com/foo/foo.git`
+
+# git diff只显示被修改的文件(不包含删除或增加)
+`git diff --diff-filter=M`
