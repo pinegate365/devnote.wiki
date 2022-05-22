@@ -4,8 +4,8 @@
 在设置完成后,在解决方案管理器下的Properties里会有Settings.Settings，里面自动化记录和初始化了所有参数。
 然后在应用程序就可以直接使用：
 * 读取参数：
-使用Properties.Settings.Default.参数名 读取参数值
+使用Properties.Settings.Default.参数名 读取参数值  
 textBox1.Text = Properties.Settings.Default.b;
 * 保存参数：
-使用Properties.Settings.Default[“参数名”] =参数值保存参数，最后save()
+使用Properties.Settings.Default[“参数名”] =参数值保存参数，最后save()  
 Properties.Settings.Default["b"] = textBox1.Text;
